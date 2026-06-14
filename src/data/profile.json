@@ -18,7 +18,7 @@
 
   "resumeLink": "https://drive.google.com/file/d/16Edc7LN4t7qLoOcdteF6yEZq9I3wTL6_/view",
 
-  "profileImage": "./assets/Img/image.png",
+  "profileImage": "../assets/Img/image.png",
 
   "careerObjective": "As a passionate and dedicated Data Analyst, my goal is to leverage data to uncover valuable insights, support strategic decision-making, and drive business growth. I aim to work in a collaborative environment where I can apply my analytical skills, solve real-world challenges, and contribute to impactful data-driven solutions while continuously learning and enhancing my expertise.",
 
